@@ -6,6 +6,8 @@ Medir se dialetos evolutivos e sinais contextuais reduzem a aceitação de opera
 ## Ambiente
 Três processos locais: A (cliente), B (servidor), C (proxy adversarial controlado). Dados sintéticos: consultar catálogo público, solicitar processamento e modificar saldo fictício, sem sistemas reais. Go e SQLite são escolhas iniciais propostas. Registrar versão, hardware, sementes de testes, configuração, número de ensaios e traços anonimizados. Separar dados de treinamento e teste.
 
+A especificação operacional do primeiro laboratório, incluindo logs de tráfego, desafios e política de bloqueio, está em [mvp-lab.md](mvp-lab.md).
+
 ## Grupos comparativos
 | Grupo | Configuração |
 |---|---|
