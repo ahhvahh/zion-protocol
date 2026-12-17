@@ -36,6 +36,22 @@ O sistema imunológico também utiliza diferentes mecanismos de reconhecimento e
 
 Nenhum desses mecanismos constitui, por si só, uma prova de identidade inviolável. Sinais podem ser observados, copiados ou imitados. Ainda assim, eles inspiram uma pergunta: podemos fazer do reconhecimento contextual e da adaptação elementos centrais da comunicação digital?
 
+## Marcas invisíveis: um precedente na inteligência artificial
+
+Essa ideia ganha uma referência concreta nas tecnologias que empresas de inteligência artificial já utilizam para reconhecer a origem de conteúdos gerados por suas redes neurais.
+
+O Google DeepMind desenvolveu o SynthID, capaz de incorporar sinais invisíveis em imagens e padrões estatísticos na geração de textos. Em 2024, um estudo publicado na Nature documentou a implantação do SynthID-Text em serviços Gemini para milhões de usuários. A OpenAI também documenta a adoção de SynthID e credenciais C2PA para identificar a procedência de mídias compatíveis.
+
+Em 2023, pesquisadores da Meta e do Inria apresentaram o Stable Signature, técnica que incorpora assinaturas diretamente ao processo de geração de imagens por modelos de difusão.
+
+Esses estudos demonstram que uma imagem ou um texto pode transportar, além de seu conteúdo principal, informações auxiliares de reconhecimento pouco perceptíveis ao leitor. Essa propriedade aproxima a marcação digital de uma questão estudada pela esteganografia: a possibilidade de incorporar informação em um conteúdo sem alterar significativamente sua interpretação.
+
+E se dois agentes cibernéticos pudessem incorporar sinais semelhantes em suas mensagens e evoluir esses sinais conforme o contexto de cada interação?
+
+Não se trata de afirmar que uma marca-d'água seja uma prova de identidade, nem que ela garanta o sigilo de uma mensagem. A proposta é investigar se marcas contextuais evolutivas, associadas a contratos compartilhados, desafios e autenticação, podem contribuir para reconhecer interlocutores legítimos.
+
+[Referências técnicas sobre marcação e procedência](../../docs/references/ai-watermarking.md).
+
 ## Uma internet de indivíduos cibernéticos
 
 Com a evolução dos agentes autônomos, imagino sistemas capazes de estabelecer relações, anunciar necessidades, cooperar, desconfiar e decidir quais operações desejam autorizar.
@@ -104,3 +120,10 @@ Convido pesquisadores, desenvolvedores e profissionais de segurança a analisar,
 5. [Emergent Covert Signaling in Adversarial Reference Games (2022)](https://openreview.net/forum?id=H-eMQbR7Z5).
 6. [United Grand Lodge of England — What is Freemasonry?](https://www.ugle.org.uk/discover-freemasonry/what-is-freemasonry).
 7. The Matrix (1999) e The Matrix Reloaded (2003), Wachowski. Referências ficcionais.
+
+8. [Dathathri et al. — Scalable watermarking for identifying large language model outputs, Nature (2024)](https://doi.org/10.1038/s41586-024-08025-4).
+9. [Google DeepMind — SynthID](https://deepmind.google/models/synthid/).
+10. [OpenAI — Advancing content provenance](https://openai.com/index/advancing-content-provenance/).
+11. [Fernandez et al. — The Stable Signature, ICCV (2023)](https://arxiv.org/abs/2303.15435).
+12. [Wen et al. — Tree-Ring Watermarks, NeurIPS (2023)](https://arxiv.org/abs/2305.20030).
+13. [C2PA — Technical Specification v2.4](https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html).
