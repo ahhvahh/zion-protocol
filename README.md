@@ -23,6 +23,10 @@ Se um adversário puder ler todo o tráfego anterior, a mudança sincronizada de
 
 - [Pesquisa de criptografia pós-quântica](docs/referencias/criptografia/README.md)
 
+## Artigos
+
+- [E se quebrar a criptografia não fosse suficiente?](artigos/seguranca-alem-da-criptografia/README.md) — rascunho para LinkedIn e capas editáveis.
+
 ## Colaboração
 
 Discussões, críticas, replicações e resultados negativos são bem-vindos. Experimentos exclusivamente em laboratório autorizado com dados fictícios. Não publicar contratos secretos, chaves, credenciais ou tráfego real. Licença ainda não definida; não presumir autorização de redistribuição.
