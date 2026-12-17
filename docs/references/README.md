@@ -42,3 +42,12 @@ Verificar resultados quantitativos e metadados completos antes de citar em publi
 ## Pesquisa específica de criptografia pós-quântica
 
 Consulte [Criptografia pós-quântica — pesquisa técnica](../referencias/criptografia/README.md), com fundamentos matemáticos, normas, benchmarks externos, evidências de adoção e recomendações para o laboratório Zion.
+
+
+## Marcação digital e procedência de IA
+
+- [Pesquisa comentada: marcas-d'água em IA e impressões digitais](ai-watermarking.md).
+- DATHATHRI et al. (2024). Scalable watermarking for identifying large language model outputs. Nature 634, 818–823. [DOI](https://doi.org/10.1038/s41586-024-08025-4).
+- FERNANDEZ et al. (2023). The Stable Signature. ICCV. [arXiv](https://arxiv.org/abs/2303.15435).
+- WEN et al. (2023). Tree-Ring Watermarks. NeurIPS. [arXiv](https://arxiv.org/abs/2305.20030).
+- [Google DeepMind SynthID](https://deepmind.google/models/synthid/), [OpenAI Content Provenance](https://openai.com/index/advancing-content-provenance/), [C2PA v2.4](https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html).
