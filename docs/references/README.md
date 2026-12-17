@@ -1,0 +1,33 @@
+# Referências bibliográficas
+Bibliografia comentada. Links para fontes originais; não redistribuímos PDFs de terceiros. As fontes são precedentes ou analogias, não demonstrações da segurança de Zion. Consulte também [BibTeX](references.bib).
+
+## Trabalhos centrais
+1. ABADI, M.; ANDERSEN, D. G. (2016). Learning to Protect Communications with Adversarial Neural Cryptography. [Google Research](https://research.google/pubs/learning-to-protect-communications-with-adversarial-neural-cryptography/) · [arXiv:1610.06918](https://arxiv.org/abs/1610.06918). Redes neurais aprendem proteção com segredo compartilhado; não oferecem prova formal.
+2. MEI, Y.; GOGINENI, K.; LAN, T.; VENKATARAMANI, G. (2021). MPD: Moving Target Defense through Communication Protocol Dialects. SecureComm. [DOI](https://doi.org/10.1007/978-3-030-90019-9_6) · [arXiv:2110.03798](https://arxiv.org/abs/2110.03798). Referência mais próxima: seleção dinâmica de dialetos por pacote. Comparar diretamente antes de alegar originalidade.
+3. YU, D.; MU, J.; GOODMAN, N. D. (2022). Emergent Covert Signaling in Adversarial Reference Games. EmeCom workshop at ICLR. [OpenReview](https://openreview.net/forum?id=H-eMQbR7Z5). Comunicação emergente adversarial, não protocolo de produção.
+4. SHARMA, R. K.; JIANG, L.; LIN, Z.; CHEN, S. (2026). PAuth – Precise Task-Scoped Authorization For Agents. [Microsoft Research](https://www.microsoft.com/en-us/research/publication/pauth-precise-task-scoped-authorization-for-agents/). Autorização específica por tarefa; não trata diretamente da troca de dialetos.
+5. SAI GUPTHAA, N. D. (2026). Computer-to-Computer Protocol Obfuscation (C2CPO): Temporal API Obfuscation as a Moving Target Defense for Internal API Communication. [SSRN](https://ssrn.com/abstract=6172085) · [DOI](https://doi.org/10.2139/ssrn.6172085). Preprint; avaliar independentemente.
+6. LYGIZOU, Z.; KALLES, D. (2025). A Biologically Inspired Trust Model for Open Multi-Agent Systems That Is Resilient to Rapid Performance Fluctuations. Applied Sciences, 15(11), 6125. [Artigo](https://www.mdpi.com/2076-3417/15/11/6125). Confiança distribuída inspirada em plasticidade sináptica.
+7. MORDATCH, I.; ABBEEL, P. (2017 preprint). Emergence of Grounded Compositional Language in Multi-Agent Populations. [OpenAI](https://openai.com/index/emergence-of-grounded-compositional-language-in-multi-agent-populations/) · [arXiv:1703.04908](https://arxiv.org/abs/1703.04908). Linguagem emergente para cooperação, não prova de segurança.
+8. FORREST, S.; PERELSON, A. S.; ALLEN, L.; CHERUKURI, R. (1994). Self-Nonself Discrimination in a Computer. IEEE Symposium on Research in Security and Privacy. [Bibliografia dos autores](https://www.cs.unm.edu/~forrest/isa_papers.html). Precedente de defesa imunológica computacional.
+9. IBM Research (2003). Autonomic personal computing. [Publicação](https://research.ibm.com/publications/autonomic-personal-computing). Computação autonômica, contexto geral.
+
+## Biologia e história
+- COLOMBELLI-NÉGREL et al. (2012). Embryonic Learning of Vocal Passwords in Superb Fairy-Wrens Reveals Intruder Cuckoo Nestlings. Current Biology 22(22), 2155–2160. [PMID 23142041](https://pubmed.ncbi.nlm.nih.gov/23142041/). Aprendizado e reconhecimento vocal.
+- Recognition of Social Identity in Ants (2012). [PMID 22461777](https://pubmed.ncbi.nlm.nih.gov/22461777/). Reconhecimento por rótulo químico e representação interna.
+- Learning Distinct Chemical Labels of Nestmates in Ants (2018). [PMID 30210320](https://pubmed.ncbi.nlm.nih.gov/30210320/). Adaptação de reconhecimento.
+- Circularly Polarized Light as a Communication Signal in Mantis Shrimps (2015). [PMID 26585281](https://pubmed.ncbi.nlm.nih.gov/26585281/). Canal perceptivo seletivo.
+- Deception by Flexible Alarm Mimicry in an African Bird (2014). [PMID 24786078](https://pubmed.ncbi.nlm.nih.gov/24786078/). Contraexemplo biológico: sinais podem ser imitados.
+- United Grand Lodge of England. [What is Freemasonry?](https://www.ugle.org.uk/discover-freemasonry/what-is-freemasonry). Contexto histórico de sinais, palavras e gestos de qualificação. Analogia, não evidência criptográfica.
+- WACHOWSKI, Lana; WACHOWSKI, Lilly. The Matrix (1999); The Matrix Reloaded (2003). Filmes, Warner Bros. Inspiração ficcional, não fonte de segurança técnica.
+
+## Normas e comparadores
+- NIST SP 800-207 (2020). [Zero Trust Architecture](https://doi.org/10.6028/NIST.SP.800-207).
+- NIST (2024). [FIPS 203, 204, 205: aprovação de padrões pós-quânticos](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved).
+- IETF [RFC 2104](https://www.rfc-editor.org/info/rfc2104) HMAC; [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446.html) TLS 1.3; [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) HTTP Message Signatures; [RFC 9458](https://www.rfc-editor.org/rfc/rfc9458.html) Oblivious HTTP.
+- IETF [RFC 8259](https://www.rfc-editor.org/info/rfc8259) JSON; [RFC 9293](https://www.rfc-editor.org/info/rfc9293) TCP; [RFC 3629](https://www.rfc-editor.org/info/rfc3629) UTF-8.
+- Signal [Double Ratchet Algorithm](https://signal.org/docs/specifications/doubleratchet/). Comparador de evolução de chaves; não equivale à troca de dialetos.
+- [Go documentation](https://go.dev/doc/) e [SQLite documentation](https://sqlite.org/docs.html). Referências de implementação propostas.
+
+## Pendências bibliográficas
+Localizar e confirmar a referência exata a Digital Ecosystems de Briscoe e De Wilde (2007) e os anúncios de migração pós-quântica de Google/Microsoft mencionados em rascunhos anteriores; não dependemos deles para a hipótese. Verificar metadados completos e resultados quantitativos dos artigos antes de citá-los em publicação acadêmica. Não se presume novidade científica.
