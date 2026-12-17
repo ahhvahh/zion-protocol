@@ -29,5 +29,11 @@ Bibliografia comentada. Links para fontes originais; não redistribuímos PDFs d
 - Signal [Double Ratchet Algorithm](https://signal.org/docs/specifications/doubleratchet/). Comparador de evolução de chaves; não equivale à troca de dialetos.
 - [Go documentation](https://go.dev/doc/) e [SQLite documentation](https://sqlite.org/docs.html). Referências de implementação propostas.
 
+## Referências adicionais confirmadas
+- KEPHART, J. O.; CHESS, D. M. (2003). The Vision of Autonomic Computing. IEEE Computer. [Registro IEEE](https://ieeexplore.ieee.org/document/1160055).
+- BRISCOE, G.; DE WILDE, P. (2007). Digital Ecosystems: Evolving Service-Oriented Architectures. [arXiv:0712.4102](https://arxiv.org/abs/0712.4102). Arquiteturas de serviços com evolução distribuída.
+- Google (2026). [Supporting the U.S. government's guidance on post-quantum cryptography](https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/). Meta de migração para 2029.
+- Microsoft (2026). [Microsoft advances quantum-safe security as the risk timeline shifts](https://www.microsoft.com/en-us/security/blog/2026/06/30/microsoft-advances-quantum-safe-security-as-the-risk-timeline-shifts/). Meta de transição de produtos e serviços para PQC até 2029.
+
 ## Pendências bibliográficas
-Localizar e confirmar a referência exata a Digital Ecosystems de Briscoe e De Wilde (2007) e os anúncios de migração pós-quântica de Google/Microsoft mencionados em rascunhos anteriores; não dependemos deles para a hipótese. Verificar metadados completos e resultados quantitativos dos artigos antes de citá-los em publicação acadêmica. Não se presume novidade científica.
+Verificar resultados quantitativos e metadados completos antes de citar em publicação acadêmica. Não se presume novidade científica. As metas de migração não provam que a criptografia atual seja quebrável em 24 horas.
