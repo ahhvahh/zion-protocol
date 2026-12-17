@@ -37,3 +37,8 @@ Bibliografia comentada. Links para fontes originais; não redistribuímos PDFs d
 
 ## Pendências bibliográficas
 Verificar resultados quantitativos e metadados completos antes de citar em publicação acadêmica. Não se presume novidade científica. As metas de migração não provam que a criptografia atual seja quebrável em 24 horas.
+
+
+## Pesquisa específica de criptografia pós-quântica
+
+Consulte [Criptografia pós-quântica — pesquisa técnica](../referencias/criptografia/README.md), com fundamentos matemáticos, normas, benchmarks externos, evidências de adoção e recomendações para o laboratório Zion.
