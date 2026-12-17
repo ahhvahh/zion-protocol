@@ -21,6 +21,8 @@ Se um adversário puder ler todo o tráfego anterior, a mudança sincronizada de
 - [Roadmap](docs/roadmap.md)
 - [Referências bibliográficas](docs/references/README.md) · [BibTeX](docs/references/references.bib)
 
+- [Pesquisa de criptografia pós-quântica](docs/referencias/criptografia/README.md)
+
 ## Colaboração
 
 Discussões, críticas, replicações e resultados negativos são bem-vindos. Experimentos exclusivamente em laboratório autorizado com dados fictícios. Não publicar contratos secretos, chaves, credenciais ou tráfego real. Licença ainda não definida; não presumir autorização de redistribuição.
