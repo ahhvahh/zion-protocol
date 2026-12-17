@@ -28,13 +28,31 @@ Confidencialidade, autenticidade, integridade e autorização são propriedades 
 
 ## O que a biologia pode ensinar?
 
-Quando escuto o canto de um pássaro, tenho acesso ao sinal, mas não necessariamente compreendo seu significado.
+Quando escuto o canto de um pássaro ou os sons de uma baleia, tenho acesso ao sinal, mas não necessariamente compreendo seu significado. Na natureza, a identidade pode estar associada a padrões aprendidos desde os primeiros estágios da vida, às relações sociais e ao contexto em que os sinais são emitidos.
 
-Um estudo publicado em Current Biology, em 2012, mostrou que a ave australiana Malurus cyaneus aprende elementos de vocalizações maternas ainda no ovo. Os sinais ajudam os pais a reconhecer seus filhotes e distinguir intrusos.
+**Cachalotes: dialetos e contexto.** Pesquisas publicadas na PNAS em 2022 identificaram sinais acústicos associados à identidade cultural de clãs de cachalotes. Seus filhotes aprendem repertórios de cliques, chamados codas, por aprendizagem social. Em 2024, pesquisadores do MIT e do Project CETI demonstraram, em Nature Communications, que essas codas apresentam estrutura combinatória: ritmo e andamento combinam-se com variações temporais e ornamentações dependentes do contexto. Ainda não conhecemos o significado de grande parte dessas vocalizações. O interessante para nossa hipótese é a existência de um repertório estruturado, compartilhado e contextual.
 
-O sistema imunológico também utiliza diferentes mecanismos de reconhecimento e resposta a ameaças. E há analogias sociais: a maçonaria emprega tradicionalmente palavras, sinais e gestos associados ao reconhecimento de membros e graus.
+**Golfinhos: assinaturas aprendidas.** Golfinhos-nariz-de-garrafa desenvolvem assobios individuais nos primeiros meses de vida, influenciados pelo ambiente social. Experimentos publicados na PNAS em 2013 indicaram que esses sinais aprendidos podem ser utilizados para se dirigir a indivíduos específicos. Uma identidade vocal pode persistir independentemente de características físicas da voz.
 
-Nenhum desses mecanismos constitui, por si só, uma prova de identidade inviolável. Sinais podem ser observados, copiados ou imitados. Ainda assim, eles inspiram uma pergunta: podemos fazer do reconhecimento contextual e da adaptação elementos centrais da comunicação digital?
+**Cabras e elefantes: memória e reconhecimento social.** Em 2012, estudos com cabras mostraram que os chamados dos filhotes são influenciados pelo grupo em que crescem e que as mães reconhecem vocalizações da prole mesmo muitos meses após o desmame. Em 2024, pesquisadores identificaram evidências de vocalizações de elefantes africanos direcionadas a destinatários específicos, análogas a nomes. Não se demonstrou que esses nomes sejam ensinados aos filhotes de uma forma equivalente à linguagem humana.
+
+**Pássaros: uma senha aprendida antes do nascimento.** Em 2012, um estudo com Malurus cyaneus mostrou que filhotes aprendem elementos do chamado materno ainda no ovo. A semelhança vocal auxilia os pais a distinguir seus filhotes de aves parasitas. O sistema imunológico oferece outra analogia, distinta do aprendizado vocal, de reconhecimento e adaptação a ameaças.
+
+Esses exemplos não demonstram a existência de criptografia animal. Eles mostram que reconhecer um indivíduo ou grupo pode depender de sinais aprendidos, memória e contexto, sem que esses sinais sejam necessariamente secretos.
+
+## Ocultismo e tradições iniciáticas: reconhecimento pelo conhecimento
+
+Uma outra inspiração vem do ocultismo, entendido aqui em seu sentido histórico e cultural de tradições esotéricas e conhecimentos reservados. A maçonaria, examinada por essa perspectiva, oferece uma analogia particularmente interessante, sem que toda a instituição se reduza ao ocultismo.
+
+Em um capítulo de 2016 do Cambridge Handbook of Western Mysticism and Esotericism, o pesquisador Jan A. M. Snoek descreve a transmissão ritualística entre gerações, a progressão por graus e os mecanismos tradicionais de reconhecimento por palavras, sinais e gestos. Os ritos variam entre tradições, e muitos de seus elementos já são públicos.
+
+O que me interessa é a possibilidade de pensar o reconhecimento para além de uma senha isolada: combinar memória, símbolos, experiências compartilhadas, interpretação e raciocínio contextual. O indivíduo poderia demonstrar não apenas que conhece determinado sinal, mas que sabe relacioná-lo a outros conhecimentos e utilizá-lo no momento adequado.
+
+Transportando essa analogia para a computação, um agente poderia adquirir inicialmente um conjunto de contratos e, a partir das interações, demonstrar continuidade de conhecimento e capacidade de responder a novos desafios. O acesso a determinados serviços dependeria de autorização verificável, não apenas de familiaridade com os sinais.
+
+Essa é uma extrapolação proposta pelo Zion Protocol. Não há comprovação de que os rituais maçônicos sejam mecanismos criptográficos, testes universais de raciocínio ou medidas objetivas de confiança. Sinais observados podem ser copiados; justamente por isso, devemos testar a resistência da proposta à imitação.
+
+[Referências sobre biologia e tradições iniciáticas](../../docs/references/biological-esoteric-recognition.md).
 
 ## Marcas invisíveis: um precedente na inteligência artificial
 
@@ -127,3 +145,15 @@ Convido pesquisadores, desenvolvedores e profissionais de segurança a analisar,
 11. [Fernandez et al. — The Stable Signature, ICCV (2023)](https://arxiv.org/abs/2303.15435).
 12. [Wen et al. — Tree-Ring Watermarks, NeurIPS (2023)](https://arxiv.org/abs/2305.20030).
 13. [C2PA — Technical Specification v2.4](https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html).
+
+14. [Hersh et al. — Evidence from sperm whale clans of symbolic marking in non-human cultures (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9478646/).
+15. [Sharma et al. — Contextual and combinatorial structure in sperm whale vocalisations (2024)](https://doi.org/10.1038/s41467-024-47221-8).
+16. [Cantor et al. — Multilevel animal societies can emerge from cultural transmission (2015)](https://doi.org/10.1038/ncomms9091).
+17. [Bottlenose dolphin calves appear to model their signature whistles on the signature whistles of community members (2004)](https://pubmed.ncbi.nlm.nih.gov/15221637/).
+18. [King e Janik — Bottlenose dolphins can use learned vocal labels to address each other (2013)](https://pubmed.ncbi.nlm.nih.gov/23878217/).
+19. [Briefer e McElligott — Social effects on vocal ontogeny in an ungulate, the goat (2012)](https://www.sciencedirect.com/science/article/pii/S0003347212000401).
+20. [Briefer et al. — Mother goats do not forget their kids’ calls (2012)](https://pubmed.ncbi.nlm.nih.gov/22719031/).
+21. [Pardo et al. — African elephants address one another with individually specific name-like calls (2024)](https://doi.org/10.1038/s41559-024-02420-w).
+22. [Pardo et al. — Author correction (2025)](https://doi.org/10.1038/s41559-025-02823-3).
+23. [Snoek — Freemasonry, Cambridge Handbook of Western Mysticism and Esotericism (2016)](https://doi.org/10.1017/CBO9781139027649.018).
+24. [Harvard Center for the Study of World Religions — Freemasonry (2026)](https://cswr.hds.harvard.edu/news/2026/08/03/freemasonry).
