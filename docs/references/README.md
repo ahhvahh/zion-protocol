@@ -51,3 +51,20 @@ Consulte [Criptografia pós-quântica — pesquisa técnica](../referencias/crip
 - FERNANDEZ et al. (2023). The Stable Signature. ICCV. [arXiv](https://arxiv.org/abs/2303.15435).
 - WEN et al. (2023). Tree-Ring Watermarks. NeurIPS. [arXiv](https://arxiv.org/abs/2305.20030).
 - [Google DeepMind SynthID](https://deepmind.google/models/synthid/), [OpenAI Content Provenance](https://openai.com/index/advancing-content-provenance/), [C2PA v2.4](https://spec.c2pa.org/specifications/specifications/2.4/specs/C2PA_Specification.html).
+
+
+## Reconhecimento biológico e tradições esotéricas
+
+[Pesquisa comentada](biological-esoteric-recognition.md).
+
+- [Hersh et al. — Evidence from sperm whale clans of symbolic marking in non-human cultures (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9478646/).
+- [Sharma et al. — Contextual and combinatorial structure in sperm whale vocalisations (2024)](https://doi.org/10.1038/s41467-024-47221-8).
+- [Cantor et al. — Multilevel animal societies can emerge from cultural transmission (2015)](https://doi.org/10.1038/ncomms9091).
+- [Bottlenose dolphin calves appear to model their signature whistles on the signature whistles of community members (2004)](https://pubmed.ncbi.nlm.nih.gov/15221637/).
+- [King e Janik — Bottlenose dolphins can use learned vocal labels to address each other (2013)](https://pubmed.ncbi.nlm.nih.gov/23878217/).
+- [Briefer e McElligott — Social effects on vocal ontogeny in an ungulate, the goat (2012)](https://www.sciencedirect.com/science/article/pii/S0003347212000401).
+- [Briefer et al. — Mother goats do not forget their kids’ calls (2012)](https://pubmed.ncbi.nlm.nih.gov/22719031/).
+- [Pardo et al. — African elephants address one another with individually specific name-like calls (2024)](https://doi.org/10.1038/s41559-024-02420-w).
+- [Pardo et al. — Author correction (2025)](https://doi.org/10.1038/s41559-025-02823-3).
+- [Snoek — Freemasonry, Cambridge Handbook of Western Mysticism and Esotericism (2016)](https://doi.org/10.1017/CBO9781139027649.018).
+- [Harvard Center for the Study of World Religions — Freemasonry (2026)](https://cswr.hds.harvard.edu/news/2026/08/03/freemasonry).
