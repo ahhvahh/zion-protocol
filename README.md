@@ -17,6 +17,7 @@ Se um adversário puder ler todo o tráfego anterior, a mudança sincronizada de
 - [Arquitetura e contratos](docs/architecture.md)
 - [Modelo de ameaças](docs/threat-model.md)
 - [Plano experimental](docs/experiments.md)
+- [Primeiro laboratório: cliente, servidor e observador](docs/mvp-lab.md)
 - [Roadmap](docs/roadmap.md)
 - [Referências bibliográficas](docs/references/README.md) · [BibTeX](docs/references/references.bib)
 
